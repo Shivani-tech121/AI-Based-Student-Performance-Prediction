@@ -1,4 +1,8 @@
-# AI-Based Student Performance Prediction
+# AI-Based Student Performance Predictio
+
+## 🚀 Live Demo
+
+[Click here to use the Student Performance Prediction App](https://ai-based-student-performance-prediction-d8wg2wf8eyte5tvqqqzto7.streamlit.app/)
 
 ## Project Overview
 An interactive Machine Learning application that predicts whether a student is likely to pass or fail based on academic and lifestyle-related features.
